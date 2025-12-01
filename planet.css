@@ -1,0 +1,154 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-image: url("https://images.pexels.com/photos/2312040/pexels-photo-2312040.jpeg?cs=srgb&dl=pexels-nicole-avagliano-1132392-2312040.jpg&fm=jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.sun {
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    position: absolute;
+    background-image: url("https://media.tenor.com/aV7bS_p8FS4AAAAi/teletubbies-baby-sun.gif");
+    background-size: cover;
+}
+
+
+.venus {
+    width: 50px;
+    height: 50px;
+    background: url("https://png.pngtree.com/png-vector/20240125/ourmid/pngtree-beautiful-planet-venus-png-image_11492992.png") no-repeat;
+    background-size: contain;
+    border-radius: 100%;
+    position: relative;
+    animation: venusOrbit 10s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ert {
+    width: 55px;
+    height: 55px;
+    background: url("https://easydrawingguides.com/wp-content/uploads/2018/01/how-to-draw-the-earth-featured-image-1200-1.png") no-repeat;
+    background-size: contain;
+    border-radius: 100%;
+    position: relative;
+    animation: ertOrbit 14s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moon {
+    width: 20px;
+    height: 20px;
+    background-color: blue;
+    background-image: url("https://cdn.britannica.com/38/166438-050-7597E9C0/Galileo-spacecraft-image-Moon-impact-basin-ray-December-7-1992.jpg");
+    background-size: contain;
+    position: absolute;
+    border-radius: 100%;
+    animation: moonOrbit 7s infinite;
+    animation-timing-function: linear;
+}
+
+.mars {
+    width: 30px;
+    height: 30px;
+    background: url("https://www.solarsystemscope.com/spacepedia/images/handbook/renders/mars.png") no-repeat;
+    background-size: contain;
+    border-radius: 100%;
+    position: relative;
+    animation: marsOrbit 16s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.jupiter {
+    width: 100px;
+    height: 100px;
+    background: url("https://www.solarsystemscope.com/spacepedia/images/handbook/renders/jupiter.png") no-repeat;
+    background-size: contain;
+    border-radius: 100%;
+    position: relative;
+    animation: jptrOrbit 3s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@keyframes venusOrbit {
+    from {
+        transform: scale(1,1) rotate(0) translate(300px) rotateY(0) scale(1,1);
+        z-index: 1;
+    }
+    to {
+        transform: scale(1,1) rotateY(360deg) translate(300px) rotateY(-360deg) scale(1,1);
+        z-index: -2;
+    }
+}
+
+
+@keyframes ertOrbit {
+    from {
+        transform: scale(1,1) rotate(0) translate(300px) rotateY(0) scale(1,1);
+        z-index: 1;
+    }
+    to {
+        transform: scale(1,1) rotateY(360deg) translate(300px) rotateY(-360deg) scale(1,1);
+        z-index: -2;
+    }
+}
+
+@keyframes moonOrbit {
+    from {
+        transform: rotate(0) translate(75px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(75px) rotate(-360deg);
+        z-index: -2;
+    }
+}
+
+@keyframes marsOrbit {
+    from {
+        transform: scale(1,1) rotate(0) translate(300px) rotateY(0) scale(1,1);
+        z-index: 2;
+    }
+    to {
+        transform: scale(1,1) rotateY(360deg) translate(300px) rotateY(-360deg) scale(1,1);
+        z-index: -2;
+    }
+}
+
+@keyframes jptrOrbit {
+    from {
+        transform: scale(1,1) rotate(0) translate(300px) rotateY(0) scale(1,1);
+        z-index: 3;
+    }
+    to {
+        transform: scale(1,1) rotateY(360deg) translate(300px) rotateY(-360deg) scale(1,1);
+        z-index: -3;
+    }
+}
